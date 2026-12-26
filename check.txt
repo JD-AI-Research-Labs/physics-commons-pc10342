@@ -1,0 +1,3 @@
+Exact cube replays 480
+One-sided tent comparisons 960
+Discrete paraboloid curvatures checked on all replay sites
